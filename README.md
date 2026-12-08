@@ -1,21 +1,25 @@
-# Everyday Treasures — GitHub Pages site
+[README.md](https://github.com/user-attachments/files/36057875/README.md)
+# Everyday Treasures · Deluxe V4
 
-A responsive static shopping-discovery site. No backend, account, paid hosting, or build step is required.
+## Contents
+- 52 curated shopping ideas across six categories
+- Responsive homepage, navigation, featured Top 10, searchable/filterable/sortable catalog
+- Original category buying tips and three editorial buying guides
+- Amazon search links tagged `everydayt0f9a-20` and link-level paid disclosures
+- About, Contact, Privacy Policy starter pages
 
-## Publish on GitHub Pages
-1. Create a **public** repository, for example `everyday-treasures`.
-2. Upload **all files in this folder** to the root of the repository (not the ZIP itself).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, and save.
-5. Wait for GitHub to show the published site URL. It is typically `https://YOUR-USERNAME.github.io/everyday-treasures/`.
+## Deploy on GitHub Pages
+1. Download and extract the ZIP.
+2. In your existing `Everyday-Treasures` GitHub repository choose **Add file → Upload files**.
+3. Drag the **contents** of the extracted folder into the repository root, including `index.html`, `app.js`, `styles.css`, `about.html`, `contact.html`, `privacy.html` and `.nojekyll`.
+4. Commit the changes; GitHub Pages will rebuild automatically.
+5. Refresh https://murphfamcali-hub.github.io/Everyday-Treasures/ after a few minutes.
 
-## Before promoting as a live affiliate store
-- Join Amazon Associates and comply with its current rules.
-- Select and verify individual products; add approved product images and tracked affiliate URLs.
-- Replace broad Amazon homepage buttons with product-specific links.
-- Complete the public contact information and review privacy/affiliate disclosures.
-- Check brand/domain availability; the site name has not been legally cleared.
-- Update the Top 10 editorially; it is **not** automatically refreshed.
-- Test all links and mobile layouts.
-
-This is a functional prototype, not a completed revenue-generating affiliate store.
+## Important
+- The Amazon buttons open tagged **search results**, not verified direct product pages. Generate direct Special Links with Amazon SiteStripe for the exact listing you select.
+- Product illustrations are emojis, not copyrighted Amazon product photos.
+- This is a curated collection, **not** a verified live ranking or automated trend feed.
+- Prices, inventory, ratings and product testimonials are deliberately not fabricated.
+- The contact page needs a real contact method and privacy policy should be reviewed before using analytics/forms.
+- Amazon Associates may review your site and account; follow current program rules.
+- A public GitHub repository exposes its files. Never commit passwords, bank information, or API keys.
