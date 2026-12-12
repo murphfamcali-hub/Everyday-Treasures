@@ -1,14 +1,266 @@
-const TAG='everydayt0f9a-20';
-const CATEGORIES=[['Kids & Toys','🧸'],['Family Gifts','🎁'],['Automotive & Tools','🔧'],['Electronics','🎧'],['Home & Kitchen','🏡'],['Pet Supplies','🐾']];
-const TIPS={'Kids & Toys':'Check age guidance, small parts, and whether batteries or extra accessories are needed.','Family Gifts':'Check recipient interests, return policies, and product size before gifting.','Automotive & Tools':'Verify vehicle compatibility, tool sizing, and safety instructions before purchasing.','Electronics':'Check ports, power ratings, device compatibility, and warranty terms.','Home & Kitchen':'Compare dimensions, cleaning requirements, and kitchen space.','Pet Supplies':'Choose sizes appropriate for your pet and supervise play when needed.'};
-const items=[{"name":"LEGO Classic Creative Suitcase","category":"Kids & Toys","description":"Portable creative building kit","emoji":"🧱","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Pokémon Battle Academy","category":"Kids & Toys","description":"Trading card game starter set","emoji":"🃏","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Squishmallows plush toys","category":"Kids & Toys","description":"Soft collectible plush gifts","emoji":"🧸","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Magna-Tiles magnetic tiles","category":"Kids & Toys","description":"Open-ended magnetic building play","emoji":"🔷","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Crayola Inspiration Art Case","category":"Kids & Toys","description":"Art supplies for creative projects","emoji":"🎨","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Hot Wheels track sets","category":"Kids & Toys","description":"Toy car racing and building","emoji":"🏎️","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Melissa & Doug wooden puzzles","category":"Kids & Toys","description":"Hands-on learning activities","emoji":"🧩","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Play-Doh modeling sets","category":"Kids & Toys","description":"Creative modeling activities","emoji":"🌈","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"National Geographic science kits","category":"Kids & Toys","description":"Hands-on science exploration","emoji":"🔬","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"LEGO Technic cars","category":"Kids & Toys","description":"Mechanical building projects","emoji":"🏁","tip":"Check age guidance, small parts, and whether batteries or extra accessories are needed."},{"name":"Ticket to Ride board game","category":"Family Gifts","description":"Strategy game for family game nights","emoji":"🎲","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"UNO card game","category":"Family Gifts","description":"Easy-to-learn family card game","emoji":"🃏","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"Instax Mini instant camera","category":"Family Gifts","description":"Instant photo gift idea","emoji":"📷","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"JBL Clip portable speaker","category":"Family Gifts","description":"Portable music for trips","emoji":"🎵","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"YETI Rambler tumbler","category":"Family Gifts","description":"Reusable drinkware gift idea","emoji":"🥤","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"Burt’s Bees gift set","category":"Family Gifts","description":"Everyday personal care gifting","emoji":"🎁","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"Adult coloring books","category":"Family Gifts","description":"Relaxing creative activity","emoji":"🖍️","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"Jigsaw puzzles 1000 piece","category":"Family Gifts","description":"Cozy family activity","emoji":"🧩","tip":"Check recipient interests, return policies, and product size before gifting."},{"name":"TEKTON 3/8-inch socket set","category":"Automotive & Tools","description":"Essential sockets for garage projects","emoji":"🔧","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"AstroAI portable tire inflator","category":"Automotive & Tools","description":"Tire maintenance accessory","emoji":"🚗","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"NOCO Boost jump starter","category":"Automotive & Tools","description":"Portable emergency jump starting","emoji":"🔋","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Chemical Guys car wash kit","category":"Automotive & Tools","description":"Exterior cleaning supplies","emoji":"🧽","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Meguiar’s Ultimate Compound","category":"Automotive & Tools","description":"Paint correction product","emoji":"✨","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"OBD2 diagnostic scanner","category":"Automotive & Tools","description":"Check engine diagnostics","emoji":"🛠️","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Digital torque wrench","category":"Automotive & Tools","description":"Accurate fastener tightening","emoji":"🔩","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Magnetic parts tray","category":"Automotive & Tools","description":"Keep bolts and washers together","emoji":"🧲","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"LED rechargeable work light","category":"Automotive & Tools","description":"Lighting for engine bay repairs","emoji":"💡","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Microfiber detailing towels","category":"Automotive & Tools","description":"Gentle cleaning and drying","emoji":"🧼","tip":"Verify vehicle compatibility, tool sizing, and safety instructions before purchasing."},{"name":"Anker Nano USB-C charger","category":"Electronics","description":"Compact USB-C power adapter","emoji":"🔌","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"Anker power bank","category":"Electronics","description":"Portable charging on the go","emoji":"🔋","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"Logitech wireless mouse","category":"Electronics","description":"Everyday computer accessory","emoji":"🖱️","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"JBL Tune wireless headphones","category":"Electronics","description":"Wireless listening option","emoji":"🎧","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"Amazon Fire TV Stick","category":"Electronics","description":"Streaming media device","emoji":"📺","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"TP-Link smart plugs","category":"Electronics","description":"App-controlled household outlets","emoji":"🏠","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"USB-C charging cables","category":"Electronics","description":"Replacement charging essentials","emoji":"🔗","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"Bluetooth item tracker","category":"Electronics","description":"Keep track of everyday items","emoji":"📍","tip":"Check ports, power ratings, device compatibility, and warranty terms."},{"name":"OXO POP storage containers","category":"Home & Kitchen","description":"Pantry organization essentials","emoji":"🥣","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Instant Pot Duo multicooker","category":"Home & Kitchen","description":"Flexible countertop cooking","emoji":"🍲","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Lodge cast iron skillet","category":"Home & Kitchen","description":"Classic stovetop cookware","emoji":"🍳","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Brita water filter pitcher","category":"Home & Kitchen","description":"Filtered water at home","emoji":"💧","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Rubbermaid food containers","category":"Home & Kitchen","description":"Meal prep and leftovers","emoji":"🥡","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Bissell Little Green cleaner","category":"Home & Kitchen","description":"Portable spot-cleaning machine","emoji":"🧽","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"Under-sink organizers","category":"Home & Kitchen","description":"Storage for compact spaces","emoji":"🗄️","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"LED motion sensor lights","category":"Home & Kitchen","description":"Convenient cabinet lighting","emoji":"💡","tip":"Compare dimensions, cleaning requirements, and kitchen space."},{"name":"KONG Classic dog toy","category":"Pet Supplies","description":"Fillable enrichment toy","emoji":"🐶","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"Chuckit! Ultra Ball","category":"Pet Supplies","description":"Fetch toy for dogs","emoji":"🎾","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"PetSafe water fountain","category":"Pet Supplies","description":"Pet drinking fountain","emoji":"🐈","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"FURminator deshedding tool","category":"Pet Supplies","description":"Coat grooming accessory","emoji":"🐾","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"Cat tunnel toy","category":"Pet Supplies","description":"Indoor cat playtime","emoji":"🐱","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"Aquarium water test kit","category":"Pet Supplies","description":"Freshwater tank monitoring","emoji":"🐟","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"Aquarium sponge filter","category":"Pet Supplies","description":"Gentle aquarium filtration","emoji":"🫧","tip":"Choose sizes appropriate for your pet and supervise play when needed."},{"name":"Automatic pet feeder","category":"Pet Supplies","description":"Scheduled pet meals","emoji":"🍽️","tip":"Choose sizes appropriate for your pet and supervise play when needed."}];
-const enc=s=>encodeURIComponent(s);
-const link=p=>'https://www.amazon.com/s?k='+enc(p.name)+'&tag='+enc(TAG);
-const card=p=>`<article class="product"><div class="art" role="img" aria-label="Decorative category illustration">${p.emoji}</div><div class="body"><div class="tag">${p.category}</div><h3>${p.name}</h3><p>${p.description}</p><div class="grow"></div><details class="detail"><summary>Buying tips & considerations</summary><p>${p.tip}</p><p>Review exact product specifications and buyer feedback on Amazon. No hands-on testing is claimed here.</p></details><a class="buy" href="${link(p)}" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon ↗</a><div class="fine">Paid affiliate link · Opens Amazon search</div></div></article>`;
-const filter=document.querySelector('#filter'), search=document.querySelector('#search'), sort=document.querySelector('#sort');
-const catalog=document.querySelector('#catalog');
-document.querySelector('#total').textContent=items.length;
-CATEGORIES.forEach(([cat,emoji])=>{const b=document.createElement('button');b.className='category';b.innerHTML=`<span aria-hidden="true">${emoji}</span>${cat}`;b.onclick=()=>{filter.value=cat;render();document.querySelector('#shop').scrollIntoView()};document.querySelector('#categories-grid').append(b);const o=document.createElement('option');o.value=cat;o.textContent=cat;filter.append(o)});
-const featured=[0,1,10,11,18,20,28,29,36,44].map(i=>items[i]).filter(Boolean);document.querySelector('#featured').innerHTML=featured.map(card).join('');
-function render(){let found=items.filter(p=>(filter.value==='All'||p.category===filter.value)&&(p.name+' '+p.description+' '+p.category).toLowerCase().includes(search.value.trim().toLowerCase()));if(sort.value==='az')found.sort((a,b)=>a.name.localeCompare(b.name));if(sort.value==='za')found.sort((a,b)=>b.name.localeCompare(a.name));catalog.innerHTML=found.map(card).join('');document.querySelector('#count').textContent=found.length+' finds';document.querySelector('#empty').hidden=!!found.length;}
-[filter,search,sort].forEach(x=>x.addEventListener(x===search?'input':'change',render));document.querySelectorAll('[data-guide]').forEach(x=>x.addEventListener('click',()=>{filter.value=x.dataset.guide;search.value='';render()}));render();
+const $ = (s) => document.querySelector(s);
+const cats = CATEGORIES.map(([name]) => name);
+const icons = ["blocks", "gift", "wrench", "headphones", "house", "paw-print"];
+const guides = [
+  [
+    "Toys for Christmas morning",
+    "For a short activity, try modeling dough. For builds that can stay out over winter break, consider bricks. Check age labels and small parts, especially with younger siblings around.",
+  ],
+  [
+    "Family gift trends to explore",
+    "Instant prints and screen-free game nights make shared gifts. Budget for film with a camera. Choose UNO for short rounds or Ticket to Ride if you have a table and a longer evening.",
+  ],
+  [
+    "Useful garage gifts",
+    "A scanner helps investigate warning lights. A socket set is for hands-on repairs. Before gifting either, check the vehicle year, diagnostic protocol and fastener sizes.",
+  ],
+  [
+    "Tech that works together",
+    "For a streaming stick, check for a free HDMI port, nearby power and support for the household’s streaming apps. For a mouse, check Bluetooth or room for a USB receiver.",
+  ],
+  [
+    "Kitchen essentials for hosting",
+    "Measure clearance under cabinets before choosing a cooker. For holiday leftovers, compare nesting containers for compact storage with stackable ones for a crowded fridge.",
+  ],
+  [
+    "Stocking stuffers for pets",
+    "For supervised indoor enrichment, try a fillable toy. For outdoor fetch, choose a ball too large to swallow. Match rubber firmness to chewing strength and replace damaged toys.",
+  ],
+];
+const featured = [12, 44, 10, 37, 7, 30, 11, 32, 23, 27];
+const models = {
+  34: [
+    "USB-C charging cables",
+    "Connector close-up only. Check both ends, cable length and wattage. The connector shape alone does not establish speed.",
+  ],
+  35: [
+    "Apple AirTag Bluetooth tracker",
+    "Setup shown with an iPhone, sold separately. Check Find My compatibility and whether you need a key ring holder.",
+  ],
+  12: [
+    "Fujifilm Instax Mini 8",
+    "Uses Instax Mini film. Check for batteries and film in the bundle.",
+  ],
+  44: [
+    "KONG Classic red dog toy",
+    "Choose size by weight and chewing strength. The red Classic differs from the black Extreme.",
+  ],
+  10: [
+    "Ticket to Ride board game",
+    "Look for the original North America map. Some expansions require a base game.",
+  ],
+  37: [
+    "Instant Pot multicooker",
+    "Compare capacity and lid clearance. Control panels vary by generation.",
+  ],
+  7: [
+    "Play-Doh orange modeling compound",
+    "Check the tub weight and color. Tools may be sold separately.",
+  ],
+  30: [
+    "Logitech MX Master wireless mouse",
+    "The original MX Master has a right-handed shape. Check receiver compatibility before buying used.",
+  ],
+  11: [
+    "UNO card game",
+    "Check the card language and house rules. Specialty editions can change the deck.",
+  ],
+  32: [
+    "Fire TV Stick (3rd generation)",
+    "Check remote inclusion and HDMI access. For 4K playback, choose a 4K model instead.",
+  ],
+  23: [
+    "MaxScan OE509 OBD2 scanner",
+    "Check your car’s protocol. A basic engine code reader may lack ABS or airbag coverage.",
+  ],
+  27: [
+    "Blue microfiber cloth",
+    "Check the weave and edge seams before using on paint. Keep wheel and body cloths separate.",
+  ],
+};
+items.forEach((p, i) => {
+  p.id = i;
+  if (models[i]) [p.name, p.tip] = models[i];
+});
+let saved = [];
+try {
+  saved = JSON.parse(localStorage.getItem("favorites") || "[]").filter(
+    (i) => items[i],
+  );
+} catch {}
+let onlySaved = false,
+  selection = [];
+const dialog = $("dialog"),
+  filter = $("#filter"),
+  query = $("#query"),
+  search = $("#search"),
+  sort = $("#sort");
+cats.forEach((c, i) => {
+  filter.add(new Option(c, c));
+  $("#cats").insertAdjacentHTML(
+    "beforeend",
+    `<button data-cat="${i}"><img src="images/${icons[i]}.svg" alt="">${c}</button>`,
+  );
+  $("#tips").insertAdjacentHTML(
+    "beforeend",
+    `<details><summary>${guides[i][0]}</summary><p>${guides[i][1]}</p><button data-cat="${i}">Explore ${c} →</button></details>`,
+  );
+});
+function photo(p) {
+  return models[p.id]
+    ? `<img class="photo" loading="lazy" src="images/${p.id}.webp" alt="${p.name}">`
+    : "";
+}
+function heart(p) {
+  return `<button class="heart" data-save="${p.id}" aria-label="Save ${p.name}" aria-pressed="${saved.includes(p.id)}">${saved.includes(p.id) ? "♥" : "♡"}</button>`;
+}
+function card(p, rank) {
+  return `<article>${heart(p)}${amazonImage(p)}<a href="#find-${p.id}">${photo(p)}${rank ? `<b>#${rank}</b>` : ""}<div class="body"><small>${p.category}</small><h3>${p.name}</h3><p>${p.description}</p></div></a><label><input type="checkbox" data-pick="${p.id}" ${selection.includes(p.id) ? "checked" : ""}> Compare</label><a class="more" href="#find-${p.id}">Details →</a></article>`;
+}
+function render() {
+  $("#saved span").textContent = saved.length;
+  $("#heading").textContent = onlySaved ? "Saved finds" : "All finds";
+  $("#featured").innerHTML = featured
+    .map((i, j) => card(items[i], j + 1))
+    .join("");
+  const found = [
+    ...featured,
+    ...items
+      .map((p) => p.id)
+      .filter((i) => !featured.includes(i))
+      .sort((a, b) => Number(!!models[b]) - Number(!!models[a])),
+  ]
+    .map((i) => items[i])
+    .filter(
+      (p) =>
+        (!onlySaved || saved.includes(p.id)) &&
+        (!$("#photos").checked || models[p.id] || amazonPhotos.has(p.id)) &&
+        (!filter.value || filter.value === p.category) &&
+        query.value
+          .trim()
+          .toLowerCase()
+          .split(/\s+/)
+          .every((w) =>
+            [p.name, p.description, p.category]
+              .join(" ")
+              .toLowerCase()
+              .includes(w),
+          ),
+    );
+  if (sort.selectedIndex)
+    found.sort(
+      (a, b) =>
+        a.name.localeCompare(b.name) * (sort.selectedIndex === 1 ? 1 : -1),
+    );
+  $("#count").textContent = found.length
+    ? found.length +
+      " finds · Photos shown where verified. Select up to three to compare."
+    : "No matches. Reset filters or save a find using the heart.";
+  $("#catalog").innerHTML = found.map((p) => card(p)).join("");
+  sync();
+}
+function sync() {
+  $("#compare").textContent = "Compare (" + selection.length + ")";
+  document.querySelectorAll("[data-pick]").forEach((x) => {
+    x.checked = selection.includes(+x.dataset.pick);
+    x.disabled = !x.checked && selection.length >= 3;
+  });
+}
+function browse(category = "", favorites = false, term = "") {
+  filter.value = category;
+  onlySaved = favorites;
+  query.value = search.value = term;
+  sort.selectedIndex = 0;
+  $("#photos").checked = false;
+  render();
+  location.hash = "shop";
+  $("#shop").scrollIntoView();
+}
+$("form").onsubmit = (e) => {
+  e.preventDefault();
+  browse("", false, search.value);
+};
+query.oninput = () => {
+  search.value = query.value;
+  render();
+};
+filter.onchange = sort.onchange = $("#photos").onchange = render;
+$("#saved").onclick = () => browse("", true);
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("button,input,a");
+  if (!el) return;
+  const d = el.dataset;
+  if ("cat" in d) browse(cats[d.cat]);
+  if ("all" in d) browse();
+  if ("pick" in d) {
+    selection = el.checked
+      ? [...selection, +d.pick]
+      : selection.filter((i) => i !== +d.pick);
+    sync();
+  }
+  if ("save" in d) {
+    const i = +d.save;
+    saved = saved.includes(i) ? saved.filter((n) => n !== i) : [...saved, i];
+    try {
+      localStorage.setItem("favorites", JSON.stringify(saved));
+    } catch {}
+    const parent = el.closest("section");
+    render();
+    parent?.querySelector(`[data-save="${i}"]`)?.focus({ preventScroll: true });
+  }
+});
+document.querySelectorAll(".arrow").forEach(
+  (b, i) =>
+    (b.onclick = () =>
+      $("#featured").scrollBy({
+        left: (i ? 1 : -1) * ($("#featured article").offsetWidth + 18),
+        behavior: "smooth",
+      })),
+);
+function show(title, body) {
+  $("#content").innerHTML = `<h2 id="title">${title}</h2>${body}`;
+  dialog.dataset.hash = location.hash;
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+function detail(p) {
+  if (amazonPhotos.has(p.id))
+    return `${amazonImage(p)}<p>${p.description}</p><strong>Before you buy</strong><p>${p.tip}</p>`;
+
+  return `${photo(p)}<p>${p.description}</p><strong>Before you buy</strong><p>${p.tip}</p><a class="cta" href="${link(p)}" target="_blank" rel="sponsored noopener">Search Amazon ↗</a><p>Paid link · Results may include other versions.</p>`;
+}
+function route() {
+  const m = location.hash.match(/^#find-(\d+)$/),
+    p = m && items[+m[1]];
+  if (dialog.open) dialog.close();
+  if (p) {
+    show(
+      p.name,
+      detail(p) +
+        `<details><summary>${guides[cats.indexOf(p.category)][0]}</summary><p>${guides[cats.indexOf(p.category)][1]}</p></details>`,
+    );
+  }
+}
+$("#compare").onclick = () =>
+  show(
+    "Compare finds",
+    selection.length < 2
+      ? "Select two or three finds using the Compare boxes."
+      : `<div class="comparison">${selection.map((i) => `<div><h3>${items[i].name}</h3>${detail(items[i])}</div>`).join("")}</div>`,
+  );
+$("#close").onclick = () => dialog.close();
+dialog.onclose = () => {
+  if (
+    !dialog.open &&
+    dialog.dataset.hash === location.hash &&
+    location.hash.startsWith("#find-")
+  )
+    history.replaceState(null, "", location.pathname + location.search);
+};
+window.onhashchange = route;
+render();
+route();
+
+loadPhotos().catch(() => {
+  /* Keep editorial cards and search links offline. */
+});

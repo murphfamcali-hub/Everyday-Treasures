@@ -1,1 +1,115 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Everyday Treasures: thoughtful shopping guides for kids, family gifts, automotive tools, gadgets, home and pet supplies."><title>Everyday Treasures | Amazing Finds for Everyday Life</title><link rel="stylesheet" href="styles.css"></head><body><div class="top">Independent shopping guides · As an Amazon Associate I earn from qualifying purchases.</div><header class="nav"><div class="navin"><a class="logo" href="index.html">Everyday <b>Treasures</b></a><nav class="links" aria-label="Main navigation"><a href="#top10">Top 10</a><a href="#categories">Categories</a><a href="#shop">All Finds</a><a href="#guides">Guides</a><a href="about.html">About</a></nav></div></header><main><section class="hero"><div class="hero-inner"><div><div class="eyebrow">SMART FINDS · EVERYDAY JOY</div><h1>Little discoveries.<br>Big everyday wins.</h1><p>Shop smarter with curated ideas for family fun, thoughtful gifts, garage upgrades, home essentials and more.</p><a class="btn" href="#shop">Explore the collection →</a></div><div class="hero-art" aria-hidden="true"><span>🧸</span><span>🔧</span><span>🎁</span><span>🎧</span><span>🏡</span><span>🐾</span></div></div></section><section class="wrap" id="categories"><div class="heading"><div><div class="eyebrow" style="color:#0b7773">Find your favorite things</div><h2>Shop by category</h2></div><p class="muted">Something for every corner of life.</p></div><div class="category-grid" id="categories-grid"></div></section><section class="wrap" id="top10" style="padding-top:10px"><div class="heading"><div><div class="eyebrow" style="color:#0b7773">Editor's starting picks</div><h2>Top 10 Featured Finds</h2></div><span class="pill">Curated selection · Not a live bestseller ranking</span></div><p class="muted">Ten ideas to start exploring. These are not claimed to be the current top-selling or trending products.</p><div class="grid" id="featured"></div></section><section class="wrap" id="shop"><div class="heading"><div><div class="eyebrow" style="color:#0b7773">The full collection</div><h2>Browse all <span id="total"></span> finds</h2></div><span class="pill" id="count"></span></div><div class="toolbar"><label class="sr" for="search">Search finds</label><input id="search" type="search" placeholder="Search toys, tools, gifts, gadgets..."><label class="sr" for="filter">Category</label><select id="filter"><option value="All">All categories</option></select><label class="sr" for="sort">Sort</label><select id="sort"><option value="default">Featured order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></div><div class="grid" id="catalog"></div><p id="empty" hidden>No matches. Try another search or category.</p></section><section class="wrap" id="guides"><div class="eyebrow" style="color:#0b7773">Shop with confidence</div><h2>Helpful buying guides</h2><div class="guides"><article class="guide"><div style="font-size:35px">🧸</div><h3>Choosing toys by age</h3><p>Check age labels, small-part warnings, interest level, and whether play needs adult supervision. A popular toy isn't always the right fit for every child.</p><a href="#shop" data-guide="Kids & Toys">Explore toys</a></article><article class="guide"><div style="font-size:35px">🔧</div><h3>Building a practical tool kit</h3><p>Start with the tools you use most. Compare metric sizes, six-point sockets, warranty coverage, and whether a kit includes the ratchet you need.</p><a href="#shop" data-guide="Automotive & Tools">Explore tools</a></article><article class="guide"><div style="font-size:35px">🎁</div><h3>Finding gifts people use</h3><p>Think about the recipient's hobbies and daily routines. Check product dimensions, compatibility, return policies, and delivery estimates at checkout.</p><a href="#shop" data-guide="Family Gifts">Explore gifts</a></article></div></section><section class="wrap" style="padding-top:5px"><div class="banner"><strong>How shopping works:</strong> Everyday Treasures is an independent recommendation site, not a checkout store. Product buttons take you to Amazon search results to check current availability, prices, and customer reviews. Links may earn us a commission on qualifying purchases. We do not claim to have tested products unless clearly stated.</div></section></main><footer class="footer"><div class="footin"><div><div class="logo">Everyday <b>Treasures</b></div><p>Amazing Finds for Everyday Life!</p><p>As an Amazon Associate I earn from qualifying purchases.</p><p>© 2026 Everyday Treasures. Independent shopping-discovery website.</p></div><div><strong>Explore</strong><p><a href="#top10">Top 10</a></p><p><a href="#categories">Categories</a></p><p><a href="#guides">Buying guides</a></p></div><div><strong>Information</strong><p><a href="about.html">About</a></p><p><a href="contact.html">Contact</a></p><p><a href="privacy.html">Privacy Policy</a></p></div></div></footer><script src="app.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore 52 Everyday Treasures, from Christmas gifts and kids’ toys to practical tools, home essentials and pet supplies."
+    />
+    <title>Everyday Treasures | Christmas Gift Guide</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="catalog.js"></script>
+    <script defer src="amazon/photos.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="strip">
+      As an Amazon Associate I earn from qualifying purchases.
+    </div>
+    <header>
+      <a class="brand" href="./"
+        ><img src="images/tree-pine.svg" alt="" />Everyday <em>Treasures</em></a
+      >
+      <form role="search">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search all 52 finds…"
+          aria-label="Search all finds"
+        /><button aria-label="Search">
+          <img src="images/search.svg" alt="" />
+        </button>
+      </form>
+      <nav>
+        <a href="#guides">Buying guides</a
+        ><button id="saved">
+          <img src="images/heart.svg" alt="" /> Saved <span>0</span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <strong>✦ &nbsp; CHRISTMAS GIFT GUIDE</strong>
+          <h1>Little treasures,<br /><em>big holiday joy.</em></h1>
+          <p>Thoughtful finds for everyone on your list.</p>
+          <a class="cta" href="#top10">Shop the Top 10 &nbsp; →</a>
+        </div>
+      </section>
+      <section id="categories">
+        <div class="row">
+          <h2>Shop by category</h2>
+          <a href="#shop" data-all>All 52 finds →</a>
+        </div>
+        <div id="cats"></div>
+      </section>
+      <section id="top10">
+        <div class="row">
+          <h2>Top 10 featured finds</h2>
+          <div>
+            <button class="arrow" aria-label="Previous finds">←</button>
+            <button class="arrow" aria-label="Next finds">→</button>
+          </div>
+        </div>
+        <div id="featured"></div>
+      </section>
+      <section id="shop">
+        <div class="row">
+          <h2 id="heading">All finds</h2>
+          <button id="compare">Compare (0)</button>
+        </div>
+        <div class="toolbar">
+          <input
+            type="search"
+            id="query"
+            placeholder="Search finds"
+            aria-label="Search collection"
+          /><select id="filter" aria-label="Category">
+            <option value="">All categories</option></select
+          ><select id="sort" aria-label="Sort">
+            <option>Featured first</option>
+            <option>A–Z</option>
+            <option>Z–A</option></select
+          ><label><input type="checkbox" id="photos" /> With photos</label
+          ><button data-all>Reset</button>
+        </div>
+        <p id="count" role="status"></p>
+        <div id="catalog"></div>
+      </section>
+      <section id="guides">
+        <h2>Christmas buying guides</h2>
+        <div id="tips"></div>
+      </section>
+      <noscript
+        >Enable JavaScript to browse and compare the collection.</noscript
+      >
+    </main>
+    <footer>
+      <a href="#guides">Buying guides</a><br />As an Amazon Associate I earn
+      from qualifying purchases.
+      <p>
+        Our Top 10 is an editorial selection. Photos show the named items or
+        indicated details. Check the exact edition, price and availability on
+        Amazon before ordering.
+      </p>
+      <a href="about.html">About</a> · <a href="contact.html">Contact</a> ·
+      <a href="privacy.html">Privacy</a> ·
+      <a href="credits.html">Photo credits</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
