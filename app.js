@@ -115,7 +115,7 @@ function heart(p) {
   return `<button class="heart" data-save="${p.id}" aria-label="Save ${p.name}" aria-pressed="${saved.includes(p.id)}">${saved.includes(p.id) ? "♥" : "♡"}</button>`;
 }
 function card(p, rank) {
-  return `<article>${heart(p)}<a href="#find-${p.id}">${photo(p)}${rank ? `<b>#${rank}</b>` : ""}<div class="body"><small>${p.category}</small><h3>${p.name}</h3><p>${p.description}</p></div></a><label><input type="checkbox" data-pick="${p.id}" ${selection.includes(p.id) ? "checked" : ""}> Compare</label><a class="more" href="#find-${p.id}">Details →</a></article>`;
+  return `<article>${heart(p)}${amazonImage(p)}<a href="#find-${p.id}">${photo(p)}${rank ? `<b>#${rank}</b>` : ""}<div class="body"><small>${p.category}</small><h3>${p.name}</h3><p>${p.description}</p></div></a><label><input type="checkbox" data-pick="${p.id}" ${selection.includes(p.id) ? "checked" : ""}> Compare</label><a class="more" href="#find-${p.id}">Details →</a></article>`;
 }
 function render() {
   $("#saved span").textContent = saved.length;
@@ -134,7 +134,7 @@ function render() {
     .filter(
       (p) =>
         (!onlySaved || saved.includes(p.id)) &&
-        (!$("#photos").checked || models[p.id]) &&
+        (!$("#photos").checked || models[p.id] || amazonPhotos.has(p.id)) &&
         (!filter.value || filter.value === p.category) &&
         query.value
           .trim()
@@ -209,16 +209,14 @@ document.addEventListener("click", (e) => {
     parent?.querySelector(`[data-save="${i}"]`)?.focus({ preventScroll: true });
   }
 });
-document
-  .querySelectorAll(".arrow")
-  .forEach(
-    (b, i) =>
-      (b.onclick = () =>
-        $("#featured").scrollBy({
-          left: (i ? 1 : -1) * ($("#featured article").offsetWidth + 18),
-          behavior: "smooth",
-        })),
-  );
+document.querySelectorAll(".arrow").forEach(
+  (b, i) =>
+    (b.onclick = () =>
+      $("#featured").scrollBy({
+        left: (i ? 1 : -1) * ($("#featured article").offsetWidth + 18),
+        behavior: "smooth",
+      })),
+);
 function show(title, body) {
   $("#content").innerHTML = `<h2 id="title">${title}</h2>${body}`;
   dialog.dataset.hash = location.hash;
@@ -226,6 +224,9 @@ function show(title, body) {
   dialog.scrollTop = 0;
 }
 function detail(p) {
+  if (amazonPhotos.has(p.id))
+    return `${amazonImage(p)}<p>${p.description}</p><strong>Before you buy</strong><p>${p.tip}</p>`;
+
   return `${photo(p)}<p>${p.description}</p><strong>Before you buy</strong><p>${p.tip}</p><a class="cta" href="${link(p)}" target="_blank" rel="sponsored noopener">Search Amazon ↗</a><p>Paid link · Results may include other versions.</p>`;
 }
 function route() {
@@ -259,3 +260,7 @@ dialog.onclose = () => {
 window.onhashchange = route;
 render();
 route();
+
+loadPhotos().catch(() => {
+  /* Keep editorial cards and search links offline. */
+});
