@@ -28,7 +28,83 @@ const guides = [
   ],
 ];
 const featured = [12, 44, 10, 37, 7, 30, 11, 32, 23, 27];
+// Photo IDs map to the item shown, a buying tip and an optional photo caption.
 const models = {
+  3: [
+    "MAGNA-TILES magnetic building tiles",
+    "Compare the shapes in each box. Long builds use many squares. Follow the age label and discard tiles with cracks or exposed magnets.",
+    "A boat built from magnetic tiles",
+  ],
+  9: [
+    "LEGO Technic Bugatti Chiron",
+    "Check the set number and whether the box contains the whole car. Search results can include separate lighting kits and display cases.",
+    "The assembled blue model on display",
+  ],
+  13: [
+    "JBL Clip 5 Bluetooth speaker",
+    "The clip is part of the speaker. Check that it fits your bag strap and compare the charging cable with the one you carry.",
+    "A clip-on speaker for music on the go",
+  ],
+  14: [
+    "YETI Rambler stainless steel tumbler",
+    "Check the base against your cup holder and look for the lid style you want. A splash-resistant lid can still leak in a backpack.",
+    "A steel tumbler without a handle",
+  ],
+  16: [
+    "Adult mandala coloring books",
+    "Look for single-sided pages if you use markers. Check paper thickness and whether colored pencils are included. Designs vary by book.",
+    "An open book with a detailed circular design",
+  ],
+  17: [
+    "Trefl 1000-piece jigsaw puzzles",
+    "Check the finished dimensions against your table or puzzle mat. Choose distinct landmarks for beginners or repeating patterns for an extra challenge.",
+    "Several boxed designs from the Trefl range",
+  ],
+  20: [
+    "NOCO Boost Plus GB40 jump starter",
+    "Confirm battery chemistry, voltage and engine size against the manufacturer’s compatibility chart. Check which clamps and charging accessories are included.",
+    "A portable 12-volt battery booster",
+  ],
+  24: [
+    "Digital torque wrench",
+    "Match the drive size to your sockets and the rated range to the work. Check the units on the display and whether the seller provides a calibration certificate.",
+    "A ratcheting wrench with a digital readout",
+  ],
+  28: [
+    "Anker 511 Nano 3 USB-C charger",
+    "Look for the 30W model. Other 511 versions have different outputs. Verify your device’s charging requirements and whether a cable comes in the box.",
+    "Anker 511 on the right, Apple adapter on the left for scale",
+  ],
+  29: [
+    "Anker PowerCore 5000 power bank",
+    "Check the charging ports, included cable and model number. Compare capacity with the device you carry and check Anker’s current recall list before purchase.",
+    "The red cylindrical 5,000 mAh model",
+  ],
+  38: [
+    "Lodge 12-inch cast iron skillet",
+    "Measure both your burner and your storage space. The rim diameter differs from the flat cooking area, and the handle adds to the overall length.",
+    "The 12-inch skillet with a helper handle",
+  ],
+  39: [
+    "Brita water filter pitcher",
+    "Measure the height of your fridge shelf and check the compatible filter type. Compare replacement filter costs as well as pitcher capacity.",
+    "A white-lidded Brita pitcher",
+  ],
+  40: [
+    "Rubbermaid Easy Find Lids glass containers",
+    "Count containers separately from lids when comparing sets. Check the instructions for lids and glass bases separately before reheating.",
+    "Glass containers with red stacking lids",
+  ],
+  48: [
+    "Soft gray cat tunnel",
+    "Compare the opening to your cat’s shoulder width. Check the floor space when extended and inspect the fabric for exposed wire before play.",
+    "A cat peeking out of a fabric play tunnel",
+  ],
+  51: [
+    "Automatic dry food pet feeder",
+    "Match the kibble size to the dispenser. Look for battery backup and removable bowls, and test portions at home before relying on a schedule.",
+    "A cat using a hopper-style feeder",
+  ],
   34: [
     "USB-C charging cables",
     "Connector close-up only. Check both ends, cable length and wattage. The connector shape alone does not establish speed.",
@@ -80,7 +156,10 @@ const models = {
 };
 items.forEach((p, i) => {
   p.id = i;
-  if (models[i]) [p.name, p.tip] = models[i];
+  if (models[i]) {
+    const [name, tip, description] = models[i];
+    Object.assign(p, { name, tip, description: description ?? p.description });
+  }
 });
 let saved = [];
 try {
@@ -108,7 +187,7 @@ cats.forEach((c, i) => {
 });
 function photo(p) {
   return models[p.id]
-    ? `<img class="photo" loading="lazy" src="images/${p.id}.webp" alt="${p.name}">`
+    ? `<img class="photo product-${p.id}" loading="lazy" src="images/${p.id}.webp" alt="${p.name}">`
     : "";
 }
 function heart(p) {

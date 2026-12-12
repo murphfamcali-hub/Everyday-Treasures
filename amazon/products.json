@@ -15,11 +15,6 @@
     "asin": ""
   },
   {
-    "id": 3,
-    "name": "Magna-Tiles magnetic tiles",
-    "asin": ""
-  },
-  {
     "id": 4,
     "name": "Crayola Inspiration Art Case",
     "asin": ""
@@ -40,33 +35,8 @@
     "asin": ""
   },
   {
-    "id": 9,
-    "name": "LEGO Technic cars",
-    "asin": ""
-  },
-  {
-    "id": 13,
-    "name": "JBL Clip portable speaker",
-    "asin": ""
-  },
-  {
-    "id": 14,
-    "name": "YETI Rambler tumbler",
-    "asin": ""
-  },
-  {
     "id": 15,
     "name": "Burt’s Bees gift set",
-    "asin": ""
-  },
-  {
-    "id": 16,
-    "name": "Adult coloring books",
-    "asin": ""
-  },
-  {
-    "id": 17,
-    "name": "Jigsaw puzzles 1000 piece",
     "asin": ""
   },
   {
@@ -80,11 +50,6 @@
     "asin": ""
   },
   {
-    "id": 20,
-    "name": "NOCO Boost jump starter",
-    "asin": ""
-  },
-  {
     "id": 21,
     "name": "Chemical Guys car wash kit",
     "asin": ""
@@ -95,11 +60,6 @@
     "asin": ""
   },
   {
-    "id": 24,
-    "name": "Digital torque wrench",
-    "asin": ""
-  },
-  {
     "id": 25,
     "name": "Magnetic parts tray",
     "asin": ""
@@ -107,16 +67,6 @@
   {
     "id": 26,
     "name": "LED rechargeable work light",
-    "asin": ""
-  },
-  {
-    "id": 28,
-    "name": "Anker Nano USB-C charger",
-    "asin": ""
-  },
-  {
-    "id": 29,
-    "name": "Anker power bank",
     "asin": ""
   },
   {
@@ -132,21 +82,6 @@
   {
     "id": 36,
     "name": "OXO POP storage containers",
-    "asin": ""
-  },
-  {
-    "id": 38,
-    "name": "Lodge cast iron skillet",
-    "asin": ""
-  },
-  {
-    "id": 39,
-    "name": "Brita water filter pitcher",
-    "asin": ""
-  },
-  {
-    "id": 40,
-    "name": "Rubbermaid food containers",
     "asin": ""
   },
   {
@@ -180,11 +115,6 @@
     "asin": ""
   },
   {
-    "id": 48,
-    "name": "Cat tunnel toy",
-    "asin": ""
-  },
-  {
     "id": 49,
     "name": "Aquarium water test kit",
     "asin": ""
@@ -192,11 +122,6 @@
   {
     "id": 50,
     "name": "Aquarium sponge filter",
-    "asin": ""
-  },
-  {
-    "id": 51,
-    "name": "Automatic pet feeder",
     "asin": ""
   }
 ]

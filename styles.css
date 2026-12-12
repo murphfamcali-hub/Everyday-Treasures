@@ -265,6 +265,25 @@ article input {
   aspect-ratio: 1.4;
   object-fit: cover;
 }
+/* Keep the complete product and both halves of the charger comparison visible. */
+article
+  :is(
+    .product-7,
+    .product-13,
+    .product-14,
+    .product-24,
+    .product-28,
+    .product-38,
+    .product-39,
+    .product-40,
+    .product-51
+  ) {
+  object-fit: contain;
+  background: #f7f5ef;
+}
+article .product-48 {
+  object-position: 50% 80%;
+}
 article b,
 .heart {
   position: absolute;
