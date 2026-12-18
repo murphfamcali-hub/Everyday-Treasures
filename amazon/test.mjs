@@ -1,5 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import vm from "node:vm";
 import worker, { match, refresh } from "./worker.mjs";
 import products from "./products.json" with { type: "json" };
 const p = { ...products[0], asin: "B000000001" };
@@ -12,8 +14,21 @@ const item = {
     },
   },
 };
-test("40 distinct entries and strict matches", () => {
-  assert.equal(new Set(products.map((p) => p.id)).size, 40);
+test("every catalog entry has either a local photo or an Amazon lookup slot", () => {
+  const names = vm.runInNewContext(
+    readFileSync(new URL("../catalog.js", import.meta.url), "utf8") +
+      ";items.map(p=>p.name)",
+  );
+  const images = new Set(readdirSync(new URL("../images/", import.meta.url)));
+  const pending = names.flatMap((name, id) =>
+    images.has(id + ".webp") ? [] : [{ id, name }],
+  );
+  assert.deepEqual(
+    products.map(({ id, name }) => ({ id, name })),
+    Array.from(pending, (p) => ({ ...p })),
+  );
+});
+test("strict listing matches", () => {
   assert.equal(match(p, item).link, item.detailPageURL);
   for (const patch of [
     { asin: "B000000002" },

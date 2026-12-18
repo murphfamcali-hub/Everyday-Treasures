@@ -1,0 +1,85 @@
+main,
+header {
+  max-width: 1050px;
+}
+.intro,
+.more-games {
+  background: #faebd8;
+  text-align: center;
+  padding: clamp(24px, 5vw, 64px) 6%;
+  border-radius: 24px;
+}
+.intro p,
+.more-games p {
+  font-size: clamp(17px, 2.2vw, 21px);
+  max-width: 720px;
+  margin: 20px auto 0;
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.duo section {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e3e5de;
+  background: white;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.duo img {
+  width: 100%;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+}
+.duo section div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: start;
+  padding: clamp(20px, 3vw, 38px);
+}
+.duo p {
+  font-size: 17px;
+}
+.duo h2 {
+  margin: 8px 0 10px;
+}
+.duo b {
+  color: #153f32;
+}
+.duo p:last-of-type {
+  margin-bottom: 28px;
+}
+.duo a {
+  margin-top: auto;
+}
+.more-games {
+  background: #eef2ec;
+  padding-block: 36px;
+}
+.more-games a {
+  margin-top: 18px;
+  display: inline-block;
+  font-weight: bold;
+}
+.sources {
+  font-size: 14px;
+  margin: 0 auto 36px;
+}
+.sources a {
+  text-decoration: underline;
+}
+@media (max-width: 730px) {
+  .duo {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .intro h1 {
+    font-size: clamp(36px, 9vw, 52px);
+  }
+  header > a:last-child {
+    font-size: 14px;
+  }
+}
