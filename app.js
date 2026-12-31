@@ -3,15 +3,15 @@ const cats = CATEGORIES.map(([name]) => name);
 const icons = ["blocks", "gift", "wrench", "headphones", "house", "paw-print"];
 const guides = [
   [
-    "Toys for Christmas morning",
-    "For a short activity, try modeling dough. For builds that can stay out over winter break, consider bricks. Check age labels and small parts, especially with younger siblings around.",
+    "Toys for creative play",
+    "For a short activity, try modeling dough. For builds that can last beyond a single afternoon, consider bricks. Check age labels and small parts, especially with younger siblings around.",
   ],
   [
-    "Family gift trends to explore",
+    "Family gifts and game nights",
     "Instant prints and screen-free game nights make shared gifts. Budget for film with a camera. Choose UNO for short rounds or Ticket to Ride if you have a table and a longer evening.",
   ],
   [
-    "Useful garage gifts",
+    "Useful garage tools and gifts",
     "A scanner helps investigate warning lights. A socket set is for hands-on repairs. Before gifting either, check the vehicle year, diagnostic protocol and fastener sizes.",
   ],
   [
@@ -19,11 +19,11 @@ const guides = [
     "For a streaming stick, check for a free HDMI port, nearby power and support for the household’s streaming apps. For a mouse, check Bluetooth or room for a USB receiver.",
   ],
   [
-    "Kitchen essentials for hosting",
-    "Measure clearance under cabinets before choosing a cooker. For holiday leftovers, compare nesting containers for compact storage with stackable ones for a crowded fridge.",
+    "Kitchen essentials for everyday use",
+    "Measure clearance under cabinets before choosing a cooker. For meal prep and leftovers, compare nesting containers for compact storage with stackable ones for a crowded fridge.",
   ],
   [
-    "Stocking stuffers for pets",
+    "Everyday essentials for pets",
     "For supervised indoor enrichment, try a fillable toy. For outdoor fetch, choose a ball too large to swallow. Match rubber firmness to chewing strength and replace damaged toys.",
   ],
 ];

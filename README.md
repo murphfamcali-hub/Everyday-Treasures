@@ -5,9 +5,9 @@ Static GitHub Pages storefront. Serve the repository root with `python3 -m http.
 ## Editorial maintenance
 
 - Keep the 52 entries in catalog.js in order. Their positions identify saved items, photos and shareable detail URLs such as `#find-12`. Append new entries and update the homepage count when expanding.
-- The models map in app.js refines catalog entries to match the photographed items. The ten featured IDs are editorial Christmas picks. The remaining 40 unphotographed ideas still need original or licensed product photography. Verify the model, retain the source and license in credits.html and add images/ID.webp before enabling a photo.
+- The models map in app.js refines catalog entries to match the photographed items. The ten featured IDs are editorial everyday picks. The remaining 40 unphotographed ideas still need original or licensed product photography. Verify the model, retain the source and license in credits.html and add images/ID.webp before enabling a photo.
 - Amazon links are paid searches with the existing tracking ID. Verify exact listings and Special Links in Amazon Associates before switching to direct links. Check Associates site registration and review privacy and contact information before release.
-- The seasonal hero is decorative. Photo attribution and licenses are in credits.html. Lucide icons are licensed under images/LICENSE.
+- The hero uses a year-round decorative gradient. Legacy seasonal images are not displayed. Photo attribution and licenses are in credits.html. Lucide icons are licensed under images/LICENSE.
 
 ## Review
 
